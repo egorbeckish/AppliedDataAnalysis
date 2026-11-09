@@ -159,7 +159,7 @@
 			<td align="center"><a href="https://vkvideo.ru/video388416394_456239588?list=ln-XFmsdtbEHzcaPSTz9I">20.10.2026</a></td>
 			<td align="center" rowspan="2">3</td>
 			<td><a href="https://github.com/egorbeckish/AppliedDataAnalysis/tree/main/Module1/NumPy/Lecture5.ipynb" rel="noopener">Знакомство с Numpy</a></td>
-			<td align="center" rowspan="4">ДЗ</td>
+			<td align="center" rowspan="4"><a href="https://github.com/egorbeckish/AppliedDataAnalysis/tree/main/Module1/Homeworks/homework2.ipynb" rel="noopener">ДЗ</a></td>
 		</tr>
 		<tr>
 			<td align="center"><a href="https://vkvideo.ru/video388416394_456239589?list=ln-VqFWz6IzjSr0Ez5g4N">23.10.2026</a></td>
@@ -168,14 +168,14 @@
 		<tr>
 			<td align="center"><a href="https://vk.ru/video388416394_456239591?list=ln-X55ZjLhh6tz5yKydgK">27.10.2026</a></td>
 			<td align="center" rowspan="2">4</td>
-			<td><a href="https://github.com/egorbeckish/AppliedDataAnalysis/tree/main/Module1/EDA/Lecture6.ipynb" rel="noopener">Визуализация данных</a></td>
+			<td><a href="https://github.com/egorbeckish/AppliedDataAnalysis/tree/main/Module1/EDA/Lecture7.ipynb" rel="noopener">Визуализация данных</a></td>
 		</tr>
 		<tr>
 			<td align="center"><a href="https://vk.ru/video388416394_456239592?list=ln-Ep128AbTWCBMdwZu98">30.10.2026</a></td>
 			<td><a href="https://github.com/egorbeckish/AppliedDataAnalysis/tree/main/Module1/Pandas/Lecture8.ipynb" rel="noopener">Продвинутые возможности Pandas</a></td>
 		</tr>
 		<tr>
-			<td align="center">03.11.2026</td>
+			<td align="center"><a href="https://vk.ru/video388416394_456239594?list=ln-iZQdODGwDvWgAzy4Iu">03.11.2026</a></td>
 			<td align="center" rowspan="2">5</td>
 			<td>Элементы теории вероятности 1</td>
 			<td align="center" rowspan="6">ДЗ</td>
